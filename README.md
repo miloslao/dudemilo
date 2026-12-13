@@ -8,3 +8,4 @@ my personal repository
 💻 Currently learning Python, with the goal of mastering different programming languages.
 
 🎮 I enjoy creating projects and exploring ideas related to video games, music, books, and football.
+
